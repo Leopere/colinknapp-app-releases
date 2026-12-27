@@ -46,6 +46,22 @@
       "notarized": true,
       "stapled": true,
       "gatekeeper_accepted": true
+    },
+    "nomodoro": {
+      "name": "Nomodoro",
+      "version": "1.1.0",
+      "download_url": "https://github.com/Leopere/colinknapp-app-releases/releases/download/nomodoro-7332229dddf1-af650308/Nomodoro.dmg",
+      "release_url": "https://github.com/Leopere/colinknapp-app-releases/releases/tag/nomodoro-7332229dddf1-af650308",
+      "sha256": "142ed84782e69ff9f999ce2f1305348aae863340df21c648658d8e68296edf85",
+      "source_revision": "7332229dddf1ba112ea486de0a261c85f56aafeb",
+      "architectures": [
+        "x86_64",
+        "arm64"
+      ],
+      "minimum_macos": "13.0",
+      "notarized": true,
+      "stapled": true,
+      "gatekeeper_accepted": true
     }
   }
 }
