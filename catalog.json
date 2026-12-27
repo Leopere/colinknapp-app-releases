@@ -34,11 +34,11 @@
     },
     "youtube-music": {
       "name": "YouTube Music",
-      "version": "3.12.1",
-      "download_url": "https://github.com/Leopere/colinknapp-app-releases/releases/download/youtube-music-f3e4c0368b61-4c9e9e43/youtube-music-f3e4c0368b61-macOS.zip",
-      "release_url": "https://github.com/Leopere/colinknapp-app-releases/releases/tag/youtube-music-f3e4c0368b61-4c9e9e43",
-      "sha256": "1d07e7bf195a4a7e2e096af8bf5cdde6dd90aaeacf25d65908a0c223158e7ece",
-      "source_revision": "f3e4c0368b61b7d0673b1a5c92054fcd5d9debb4",
+      "version": "3.12.2",
+      "download_url": "https://github.com/Leopere/colinknapp-app-releases/releases/download/youtube-music-60476f59f963-4136147f/youtube-music-60476f59f963-macOS.zip",
+      "release_url": "https://github.com/Leopere/colinknapp-app-releases/releases/tag/youtube-music-60476f59f963-4136147f",
+      "sha256": "7ed20291794b83d8df66fdcbf5e9d05b40690b7953080e4f8510fb3ae275fa13",
+      "source_revision": "60476f59f963f98b43ab216f34cfefadf5f012ad",
       "architectures": [
         "arm64"
       ],
