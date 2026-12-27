@@ -31,6 +31,21 @@
       "notarized": true,
       "stapled": true,
       "gatekeeper_accepted": true
+    },
+    "youtube-music": {
+      "name": "YouTube Music",
+      "version": "3.12.1",
+      "download_url": "https://github.com/Leopere/colinknapp-app-releases/releases/download/youtube-music-f3e4c0368b61-4c9e9e43/youtube-music-f3e4c0368b61-macOS.zip",
+      "release_url": "https://github.com/Leopere/colinknapp-app-releases/releases/tag/youtube-music-f3e4c0368b61-4c9e9e43",
+      "sha256": "1d07e7bf195a4a7e2e096af8bf5cdde6dd90aaeacf25d65908a0c223158e7ece",
+      "source_revision": "f3e4c0368b61b7d0673b1a5c92054fcd5d9debb4",
+      "architectures": [
+        "arm64"
+      ],
+      "minimum_macos": "12.0",
+      "notarized": true,
+      "stapled": true,
+      "gatekeeper_accepted": true
     }
   }
 }
