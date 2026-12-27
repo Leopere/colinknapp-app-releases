@@ -49,11 +49,11 @@
     },
     "nomodoro": {
       "name": "Nomodoro",
-      "version": "1.1.1",
-      "download_url": "https://github.com/Leopere/colinknapp-app-releases/releases/download/nomodoro-35b2d31b8b62-af650308/Nomodoro.dmg",
-      "release_url": "https://github.com/Leopere/colinknapp-app-releases/releases/tag/nomodoro-35b2d31b8b62-af650308",
-      "sha256": "397198bd1be1346dc9e8d4fd3f823116ab48921729fa7fb6b7adc6ff661fad29",
-      "source_revision": "35b2d31b8b626894697f78e7569d360d34e000d2",
+      "version": "1.1.2",
+      "download_url": "https://github.com/Leopere/colinknapp-app-releases/releases/download/nomodoro-d837fc6f948e-af650308/Nomodoro.dmg",
+      "release_url": "https://github.com/Leopere/colinknapp-app-releases/releases/tag/nomodoro-d837fc6f948e-af650308",
+      "sha256": "62def1189f94a26639de0e1997391c3af9c0e09cde73814147eef272b41eb343",
+      "source_revision": "d837fc6f948e7692ca49174c770701b0cbeed16e",
       "architectures": [
         "x86_64",
         "arm64"
